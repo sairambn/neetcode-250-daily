@@ -1,0 +1,57 @@
+name: Update NeetCode Progress
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "solutions/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-progress:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README progress count
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+
+          solutions = pathlib.Path("solutions")
+          solved = sum(1 for p in solutions.iterdir() if p.is_dir()) if solutions.exists() else 0
+          total = 250
+          pct = solved / total * 100
+
+          readme = pathlib.Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          text = re.sub(
+              r"(<!--PROGRESS-->).*?(<!--/PROGRESS-->)",
+              rf"\1{solved} / {total} ({pct:.1f}%)\2",
+              text,
+              flags=re.DOTALL,
+          )
+          text = re.sub(
+              r"https://img\.shields\.io/badge/Progress-\d+%2F250-[a-zA-Z0-9]+",
+              f"https://img.shields.io/badge/Progress-{solved}%2F250-34d399",
+              text,
+          )
+          readme.write_text(text, encoding="utf-8")
+          print(f"Progress synced: {solved}/{total} ({pct:.1f}%)")
+          PY
+
+      - name: Commit updated README
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "Sairam BN"
+          git config user.email "bnsairam14@gmail.com"
+          git add README.md
+          git commit -m "chore(readme): update NeetCode 250 progress [skip ci]"
+          git push
