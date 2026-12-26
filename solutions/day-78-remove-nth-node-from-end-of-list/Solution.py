@@ -1,3 +1,4 @@
+from typing import List, Optional
 class Solution:
     def removeNthFromEnd(self, head: Optional[ListNode], n: int) -> Optional[ListNode]:
         dummy=ListNode(0,head); fast=slow=dummy

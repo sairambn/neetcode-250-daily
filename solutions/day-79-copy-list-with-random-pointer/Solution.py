@@ -1,3 +1,4 @@
+from typing import List, Optional
 class Solution:
     def copyRandomList(self, head: 'Optional[Node]') -> 'Optional[Node]':
         mp={}; cur=head

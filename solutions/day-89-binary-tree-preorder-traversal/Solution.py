@@ -1,3 +1,4 @@
+from typing import List, Optional
 class Solution:
     def preorderTraversal(self,root:Optional[TreeNode])->List[int]:
         if not root:return []

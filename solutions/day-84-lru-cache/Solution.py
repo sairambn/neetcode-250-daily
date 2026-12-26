@@ -1,3 +1,4 @@
+from collections import OrderedDict
 class LRUCache:
     def __init__(self,capacity:int):
         self.cap=capacity;self.d=OrderedDict()

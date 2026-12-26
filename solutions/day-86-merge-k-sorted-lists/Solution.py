@@ -1,3 +1,4 @@
+from typing import List, Optional
 import heapq
 class Solution:
     def mergeKLists(self,lists:List[Optional[ListNode]])->Optional[ListNode]:
