@@ -1,3 +1,4 @@
+import java.util.*;
 class LFUCache {
     int cap,low=0;Map<Integer,Integer> val=new HashMap<>(),freq=new HashMap<>();
     Map<Integer,LinkedHashSet<Integer>> groups=new HashMap<>();

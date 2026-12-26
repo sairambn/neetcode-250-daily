@@ -1,3 +1,5 @@
+#include <bits/stdc++.h>
+using namespace std;
 class LFUCache {
     int cap,low=0;unordered_map<int,int> val,freq;unordered_map<int,list<int>> groups;unordered_map<int,list<int>::iterator> pos;
     void touch(int k){int f=freq[k];groups[f].erase(pos[k]);if(groups[f].empty()){groups.erase(f);if(low==f)++low;}freq[k]=f+1;groups[f+1].push_back(k);pos[k]=prev(groups[f+1].end());}

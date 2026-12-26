@@ -1,3 +1,5 @@
+#include <bits/stdc++.h>
+using namespace std;
 class LRUCache {
     int cap;list<pair<int,int>> order;unordered_map<int,list<pair<int,int>>::iterator> m;
 public:

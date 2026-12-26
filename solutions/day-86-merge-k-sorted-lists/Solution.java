@@ -1,3 +1,4 @@
+import java.util.*;
 class Solution {
     public ListNode mergeKLists(ListNode[] lists) {
         PriorityQueue<ListNode> q=new PriorityQueue<>((a,b)->Integer.compare(a.val,b.val));

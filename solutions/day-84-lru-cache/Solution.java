@@ -1,3 +1,4 @@
+import java.util.*;
 class LRUCache {
     private final int cap;private final LinkedHashMap<Integer,Integer> m;
     public LRUCache(int capacity){cap=capacity;m=new LinkedHashMap<>(16,0.75f,true);}
