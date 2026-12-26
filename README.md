@@ -5,7 +5,7 @@
 One problem a day until the full list is done.  
 Every solution is written in **Python**, **Java**, and **C++** with clean structure.
 
-![Progress](https://img.shields.io/badge/Progress-77%2F250-34d399?style=flat-square)
+![Progress](https://img.shields.io/badge/Progress-90%2F250-34d399?style=flat-square)
 ![Basics](https://img.shields.io/badge/Basics-30%2F30-11151b?style=flat-square)
 ![Languages](https://img.shields.io/badge/Languages-Python%20%7C%20Java%20%7C%20C%2B%2B-11151b?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/License-MIT-11151b?style=flat-square)](./LICENSE)
