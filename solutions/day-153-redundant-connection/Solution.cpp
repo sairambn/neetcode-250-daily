@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
     int find(vector<int>& p, int x) {
         return p[x] == x ? x : p[x] = find(p, p[x]);
