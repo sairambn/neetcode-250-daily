@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Trie {
     struct Node {
         Node* children[26]{};
