@@ -30,7 +30,7 @@ Build durable problem-solving skill—not just a folder of copied answers. Every
 | [`docs/PATTERN_PLAYBOOK.md`](./docs/PATTERN_PLAYBOOK.md) | Pattern recognition and decision guide |
 | [`docs/REVISION_SYSTEM.md`](./docs/REVISION_SYSTEM.md) | Spaced repetition and mistake tracking |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Solution quality and contribution standards |
-| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |
+| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |\n| [`scripts/audit_roadmap.py`](./scripts/audit_roadmap.py) | Roadmap integrity audit |\n| [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) | Known roadmap discrepancies and audit results |
 
 ## Language coverage
 
@@ -81,7 +81,7 @@ For each problem, aim to record:
 
 See the detailed [study plan](./docs/STUDY_PLAN.md) before choosing your pace.
 
-## Progress tracking
+## Roadmap integrity\n\nThe roadmap is under source verification. Run `python scripts/audit_roadmap.py` to check its 250 numbered entries, 18 sections, category counts, and difficulty distribution. The current audit findings are documented in [ROADMAP_AUDIT.md](./docs/ROADMAP_AUDIT.md). Do not treat the manually maintained roadmap as officially reconciled until those warnings are resolved.\n\n## Progress tracking
 
 Use Git history as your source of truth. Update your own checklist or progress notes only after verifying the relevant solution files. Avoid hard-coded progress percentages: they become misleading when files are added, renamed, or corrected.
 
