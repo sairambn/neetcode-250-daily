@@ -36,9 +36,9 @@ OFFICIAL_CATEGORIES = {
     "Math and Geometry": 13,
 }
 OFFICIAL_DIFFICULTIES = {"Easy": 60, "Medium": 155, "Hard": 35}
-HEADING = re.compile(r"^## (.+?) \\((\\d+)\\)$")
+HEADING = re.compile(r"^## (.+?) \((\d+)\)$")
 ENTRY = re.compile(
-    r"^(\\d+)\\. \\[([^\\]]+)\\]\\((https://leetcode\\.com/problems/([^/]+)/?)\\) - (Easy|Medium|Hard)$"
+    r"^(\d+)\. \[([^\]]+)\]\((https://leetcode\.com/problems/([^/]+)/?)\) - (Easy|Medium|Hard)$"
 )
 
 
@@ -70,7 +70,7 @@ def main() -> int:
             sections[active] = {"declared": int(heading.group(2)), "entries": []}
             continue
 
-        if re.match(r"^\\d+\\. ", line):
+        if re.match(r"^\d+\. ", line):
             match = ENTRY.match(line)
             if not match:
                 structural_errors.append(f"line {line_no}: malformed numbered problem entry")
@@ -116,7 +116,7 @@ def main() -> int:
         f"{name} {actual_difficulties.get(name, 0)} (official {count})"
         for name, count in OFFICIAL_DIFFICULTIES.items()
     ))
-    print("\\nCATEGORY CHECK")
+    print("\nCATEGORY CHECK")
     content_warnings: list[str] = []
     for category, expected in OFFICIAL_CATEGORIES.items():
         actual = actual_categories.get(category, 0)
@@ -132,24 +132,24 @@ def main() -> int:
 
     duplicate_slugs = {slug: items for slug, items in slugs.items() if len(items) > 1}
     if duplicate_slugs:
-        print("\\nREPEATED PROBLEM SLUGS (review; some category overlap may be intentional)")
+        print("\nREPEATED PROBLEM SLUGS (review; some category overlap may be intentional)")
         for slug, items in sorted(duplicate_slugs.items()):
             cats = ", ".join(item["category"] for item in items)
             print(f"- {slug}: {cats}")
 
     if structural_errors:
-        print("\\nSTRUCTURAL ERRORS")
+        print("\nSTRUCTURAL ERRORS")
         for error in structural_errors:
             print(f"- {error}")
     if content_warnings:
-        print("\\nCONTENT WARNINGS")
+        print("\nCONTENT WARNINGS")
         for warning in content_warnings:
             print(f"- {warning}")
 
     if not structural_errors and not content_warnings:
-        print("\\nPASS: roadmap structure and official totals match.")
+        print("\nPASS: roadmap structure and official totals match.")
     elif not structural_errors:
-        print("\\nSTRUCTURE PASS: content mismatches need a source-verified review.")
+        print("\nSTRUCTURE PASS: content mismatches need a source-verified review.")
 
     if structural_errors or (args.strict_content and content_warnings):
         return 1
