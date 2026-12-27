@@ -43,6 +43,7 @@ class Twitter {
             following.computeIfAbsent(followerId, x -> new java.util.HashSet<>()).add(followeeId);
     }
     public void unfollow(int followerId, int followeeId) {
-        following.getOrDefault(followerId, java.util.Collections.emptySet()).remove(followeeId);
+        java.util.Set<Integer> set = following.get(followerId);
+        if (set != null) set.remove(followeeId);
     }
 }
