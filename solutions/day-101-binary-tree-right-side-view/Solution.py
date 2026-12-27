@@ -7,13 +7,14 @@ class Solution:
             return []
         result, queue = [], deque([root])
         while queue:
-            for i in range(len(queue)):
+            level_size = len(queue)
+            for i in range(level_size):
                 node = queue.popleft()
                 if node.left:
                     queue.append(node.left)
                 if node.right:
                     queue.append(node.right)
-                if i == 0:
+                if i == level_size - 1:
                     last = node.val
             result.append(last)
         return result
