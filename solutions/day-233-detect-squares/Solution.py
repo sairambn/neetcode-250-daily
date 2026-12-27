@@ -7,8 +7,9 @@ class DetectSquares:
 
     def add(self, point: list[int]) -> None:
         x, y = point
+        if self.counts[(x, y)] == 0:
+            self.points_by_y[y].append(x)
         self.counts[(x, y)] += 1
-        self.points_by_y[y].append(x)
 
     def count(self, point: list[int]) -> int:
         x, y = point
