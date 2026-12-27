@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,22 +32,29 @@ def main() -> int:
             folders.append((int(match.group(1)), path.name, missing))
 
     complete = [item for item in folders if not item[2]]
+    day_numbers = [item[0] for item in folders]
+    counts = Counter(day_numbers)
+    duplicate_days = sorted(day for day, count in counts.items() if count > 1)
+    missing_days = sorted(set(range(1, 251)) - set(day_numbers))
     print(f"Solution folders discovered: {len(folders)}")
     print(f"Complete Python + Java + C++ sets: {len(complete)}")
     if folders:
-        print(f"Day range: {min(x[0] for x in folders)}–{max(x[0] for x in folders)}")
+        print(f"Day range: {min(day_numbers)}–{max(day_numbers)}")
+    print(f"Missing day numbers: {missing_days if missing_days else 'none'}")
+    print(f"Duplicate day numbers: {duplicate_days if duplicate_days else 'none'}")
 
     missing_sets = [item for item in folders if item[2]]
     for day, name, missing in missing_sets:
         print(f"MISSING {name}: {', '.join(missing)}")
 
-    if not missing_sets:
-        print("PASS: every discovered day has Python, Java, and C++ files.")
+    structural_gap = bool(missing_days or duplicate_days)
+    if not missing_sets and not structural_gap:
+        print("PASS: days 1–250 each have Python, Java, and C++ files.")
     elif args.strict:
-        print(f"FAIL: {len(missing_sets)} day folder(s) are incomplete.")
+        print(f"FAIL: {len(missing_sets)} incomplete folder(s); day-number gaps or duplicates: {structural_gap}.")
         return 1
     else:
-        print("REPORT ONLY: complete the missing language files before enabling strict mode.")
+        print("REPORT ONLY: repair missing language files or day numbers before enabling strict mode.")
     return 0
 
 
