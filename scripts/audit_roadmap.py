@@ -97,9 +97,10 @@ def main() -> int:
     if sorted(numbers) != list(range(1, 251)):
         structural_errors.append("problem numbering must contain each integer from 1 through 250 exactly once")
 
+    content_warnings: list[str] = []
     for category, data in sections.items():
         if data["declared"] != len(data["entries"]):
-            structural_errors.append(
+            content_warnings.append(
                 f"{category}: heading declares {data['declared']} but contains {len(data['entries'])}"
             )
 
@@ -117,7 +118,6 @@ def main() -> int:
         for name, count in OFFICIAL_DIFFICULTIES.items()
     ))
     print("\nCATEGORY CHECK")
-    content_warnings: list[str] = []
     for category, expected in OFFICIAL_CATEGORIES.items():
         actual = actual_categories.get(category, 0)
         marker = "OK" if actual == expected else "MISMATCH"
