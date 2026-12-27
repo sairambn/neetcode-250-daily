@@ -1,6 +1,7 @@
 class Solution {
     private int best = Integer.MIN_VALUE;
     public int maxPathSum(TreeNode root) {
+        best = Integer.MIN_VALUE;
         gain(root);
         return best;
     }
