@@ -6,6 +6,7 @@
 
 [![Problems](https://img.shields.io/badge/Problem%20Roadmap-250-2563eb?style=for-the-badge)](./PROBLEMS.md)
 [![Languages](https://img.shields.io/badge/Languages-Python%20%7C%20Java%20%7C%20C%2B%2B-0f766e?style=for-the-badge)](#language-coverage)
+[![Implementation coverage](https://img.shields.io/badge/Implementations-250%2F250-16a34a?style=for-the-badge)](#solution-coverage)
 [![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](./LICENSE)
 
 [Roadmap](./PROBLEMS.md) · [Study Plan](./docs/STUDY_PLAN.md) · [Pattern Playbook](./docs/PATTERN_PLAYBOOK.md) · [Revision System](./docs/REVISION_SYSTEM.md) · [Contributing](./CONTRIBUTING.md)
@@ -30,7 +31,10 @@ Build durable problem-solving skill—not just a folder of copied answers. Every
 | [`docs/PATTERN_PLAYBOOK.md`](./docs/PATTERN_PLAYBOOK.md) | Pattern recognition and decision guide |
 | [`docs/REVISION_SYSTEM.md`](./docs/REVISION_SYSTEM.md) | Spaced repetition and mistake tracking |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Solution quality and contribution standards |
-| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |\n| [`scripts/audit_roadmap.py`](./scripts/audit_roadmap.py) | Roadmap integrity audit |\n| [`scripts/check_solution_coverage.py`](./scripts/check_solution_coverage.py) | Python / Java / C++ coverage report |\n| [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) | Known roadmap discrepancies and audit results |
+| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |
+| [`scripts/audit_roadmap.py`](./scripts/audit_roadmap.py) | Roadmap integrity audit |
+| [`scripts/check_solution_coverage.py`](./scripts/check_solution_coverage.py) | Python / Java / C++ coverage report |
+| [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) | Known roadmap discrepancies and audit results |
 
 ## Language coverage
 
@@ -41,6 +45,12 @@ Solutions are organized around three interview languages:
 - **C++** — STL fluency, performance, and memory-aware implementation.
 
 A problem is only marked complete when the implementation you claim is present, readable, and tested. Do not treat a copied or unverified answer as a solved problem.
+
+## Solution coverage
+
+<badge color="success">250 / 250 roadmap folders</badge>
+
+Every numbered day folder from 1 through 250 contains a Python, Java, and C++ implementation. GitHub Actions checks all three files are present and runs Python syntax compilation across the solution tree. This is a source-coverage and syntax check—not a claim that every solution has been runtime-tested against LeetCode.
 
 ## The daily workflow
 
@@ -81,7 +91,11 @@ For each problem, aim to record:
 
 See the detailed [study plan](./docs/STUDY_PLAN.md) before choosing your pace.
 
-## Roadmap integrity\n\nThe roadmap is under source verification. Run `python scripts/audit_roadmap.py` to check its 250 numbered entries, 18 sections, category counts, and difficulty distribution. The current audit findings are documented in [ROADMAP_AUDIT.md](./docs/ROADMAP_AUDIT.md). Do not treat the manually maintained roadmap as officially reconciled until those warnings are resolved.\n\n## Progress tracking
+## Roadmap integrity
+
+The roadmap is under source verification. Run `python scripts/audit_roadmap.py` to check its 250 numbered entries, 18 sections, category counts, and difficulty distribution. The current audit findings are documented in [ROADMAP_AUDIT.md](./docs/ROADMAP_AUDIT.md). Do not treat the manually maintained roadmap as officially reconciled until those warnings are resolved.
+
+## Progress tracking
 
 Use Git history as your source of truth. Update your own checklist or progress notes only after verifying the relevant solution files. Avoid hard-coded progress percentages: they become misleading when files are added, renamed, or corrected.
 
