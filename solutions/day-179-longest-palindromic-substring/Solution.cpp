@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
     pair<int,int> expand(const string& s, int l, int r) {
         while (l >= 0 && r < (int)s.size() && s[l] == s[r]) { --l; ++r; }
