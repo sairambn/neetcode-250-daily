@@ -9,6 +9,7 @@ class Solution {
     }
 public:
     int maxPathSum(TreeNode* root) {
+        best = INT_MIN;
         gain(root);
         return best;
     }
