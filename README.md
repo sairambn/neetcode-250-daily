@@ -30,7 +30,7 @@ Build durable problem-solving skill—not just a folder of copied answers. Every
 | [`docs/PATTERN_PLAYBOOK.md`](./docs/PATTERN_PLAYBOOK.md) | Pattern recognition and decision guide |
 | [`docs/REVISION_SYSTEM.md`](./docs/REVISION_SYSTEM.md) | Spaced repetition and mistake tracking |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Solution quality and contribution standards |
-| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |\n| [`scripts/audit_roadmap.py`](./scripts/audit_roadmap.py) | Roadmap integrity audit |\n| [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) | Known roadmap discrepancies and audit results |
+| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |\n| [`scripts/audit_roadmap.py`](./scripts/audit_roadmap.py) | Roadmap integrity audit |\n| [`scripts/check_solution_coverage.py`](./scripts/check_solution_coverage.py) | Python / Java / C++ coverage report |\n| [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) | Known roadmap discrepancies and audit results |
 
 ## Language coverage
 
