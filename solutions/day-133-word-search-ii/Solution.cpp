@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
     struct TrieNode {
         unordered_map<char, TrieNode*> next;
