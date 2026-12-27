@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
     void backtrack(const string& s, int index, vector<string>& parts, vector<string>& result) {
         int remaining = s.size() - index, slots = 4 - parts.size();
