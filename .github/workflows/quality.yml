@@ -25,3 +25,5 @@ jobs:
         run: python scripts/audit_roadmap.py
       - name: Report Python, Java, and C++ solution coverage
         run: python scripts/check_solution_coverage.py
+      - name: Compile-check Python solution syntax
+        run: python -m compileall -q solutions
