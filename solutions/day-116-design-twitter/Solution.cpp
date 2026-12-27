@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Twitter {
     struct Tweet { int id, time; };
     struct Cursor { int user, index, time, tweet; };
