@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class MyCircularQueue {
     vector<int>a;int k,head=0,size=0;
 public:
