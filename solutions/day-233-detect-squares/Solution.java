@@ -4,8 +4,9 @@ class DetectSquares {
     public DetectSquares() {}
     public void add(int[] point) {
         int x = point[0], y = point[1];
+        if (count[x][y] == 0)
+            byY.computeIfAbsent(y, key -> new java.util.ArrayList<>()).add(x);
         count[x][y]++;
-        byY.computeIfAbsent(y, key -> new java.util.ArrayList<>()).add(x);
     }
     public int count(int[] point) {
         int x = point[0], y = point[1], answer = 0;
