@@ -1,56 +1,125 @@
 <div align="center">
 
-# NeetCode 250 Daily
+# NEETCODE 250 — DSA MASTERY
 
-One problem a day until the full list is done.  
-Every solution is written in **Python**, **Java**, and **C++** with clean structure.
+**One repository. Three languages. 250 problems. A repeatable interview-preparation system.**
 
-![Progress](https://img.shields.io/badge/Progress-90%2F250-34d399?style=flat-square)
-![Basics](https://img.shields.io/badge/Basics-30%2F30-11151b?style=flat-square)
-![Languages](https://img.shields.io/badge/Languages-Python%20%7C%20Java%20%7C%20C%2B%2B-11151b?style=flat-square)
-[![License: MIT](https://img.shields.io/badge/License-MIT-11151b?style=flat-square)](./LICENSE)
+[![Problems](https://img.shields.io/badge/Problem%20Roadmap-250-2563eb?style=for-the-badge)](./PROBLEMS.md)
+[![Languages](https://img.shields.io/badge/Languages-Python%20%7C%20Java%20%7C%20C%2B%2B-0f766e?style=for-the-badge)](#language-coverage)
+[![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](./LICENSE)
 
-**Progress:**  / 250 (30.8%)<!--/PROGRESS--> &nbsp;·&nbsp; **Basics:** 30 / 30
+[Roadmap](./PROBLEMS.md) · [Study Plan](./docs/STUDY_PLAN.md) · [Pattern Playbook](./docs/PATTERN_PLAYBOOK.md) · [Revision System](./docs/REVISION_SYSTEM.md) · [Contributing](./CONTRIBUTING.md)
 
 </div>
 
 ---
 
-## What's Inside
+## The mission
 
-- [`solutions/`](./solutions) — daily solutions for NeetCode 250 problems (auto-counted on every push)
-- [`basics/`](./basics) — 30 foundational coding questions for beginners
-- [`PROBLEMS.md`](./PROBLEMS.md) — full ordered list of all 250 problems with LeetCode links
-- [`BASIC_CODING_QUESTIONS.md`](./BASIC_CODING_QUESTIONS.md) — the 30 basic questions
+Build durable problem-solving skill—not just a folder of copied answers. Every problem should help you understand a reusable pattern, explain the trade-offs, implement a reliable solution, and recall it later without looking.
 
-## Categories
+## Repository map
 
-| Category | Count | Category | Count |
-| :--- | :---: | :--- | :---: |
-| Arrays and Hashing | 22 | Tries | 4 |
-| Two Pointers | 13 | Graphs | 21 |
-| Sliding Window | 9 | Advanced Graphs | 10 |
-| Stack | 14 | 1-D DP | 17 |
-| Binary Search | 14 | 2-D DP | 16 |
-| Linked List | 14 | Greedy | 14 |
-| Trees | 23 | Intervals | 7 |
-| Heap / Priority Queue | 12 | Math and Geometry | 13 |
-| Backtracking | 17 | Bit Manipulation | 10 |
+| Path | Purpose |
+|---|---|
+| [`PROBLEMS.md`](./PROBLEMS.md) | Ordered 250-problem roadmap and LeetCode links |
+| [`basics/`](./basics) | Foundational coding exercises |
+| [`solutions/`](./solutions) | Problem implementations |
+| [`BASIC_CODING_QUESTIONS.md`](./BASIC_CODING_QUESTIONS.md) | 30 beginner-level questions |
+| [`docs/STUDY_PLAN.md`](./docs/STUDY_PLAN.md) | Structured learning plan |
+| [`docs/PATTERN_PLAYBOOK.md`](./docs/PATTERN_PLAYBOOK.md) | Pattern recognition and decision guide |
+| [`docs/REVISION_SYSTEM.md`](./docs/REVISION_SYSTEM.md) | Spaced repetition and mistake tracking |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Solution quality and contribution standards |
+| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |
 
-**Total:** **250**
+## Language coverage
 
-## Workflow
+Solutions are organized around three interview languages:
 
-1. Pick the next problem from [`PROBLEMS.md`](./PROBLEMS.md)
-2. Solve it on LeetCode
-3. Add clean implementations in Python, Java, and C++ under `solutions/`
-4. GitHub Actions automatically updates the solved count and badge above
+- **Python** — concise implementation and rapid prototyping.
+- **Java** — explicit types, collections, and object-oriented design.
+- **C++** — STL fluency, performance, and memory-aware implementation.
 
-## References
+A problem is only marked complete when the implementation you claim is present, readable, and tested. Do not treat a copied or unverified answer as a solved problem.
 
-- Playlist: [NeetCode 250](https://www.youtube.com/playlist?list=PLot-Xpze53ldOyuteC44ap08G1YvCc0Gy)
-- Official list: [neetcode.io/practice](https://neetcode.io/practice)
+## The daily workflow
+
+1. **Attempt first.** Spend 25–40 minutes exploring the problem before reading an editorial.
+2. **Identify the pattern.** Write down the clue that suggests the data structure or algorithm.
+3. **Implement.** Solve independently, then write clean code.
+4. **Explain.** Record the invariant, correctness reasoning, complexity, and edge cases.
+5. **Verify.** Test normal, boundary, and adversarial inputs.
+6. **Translate.** Re-implement in the other languages as deliberate practice.
+7. **Review.** Re-solve from memory on the revision dates in the [revision system](./docs/REVISION_SYSTEM.md).
+
+## Definition of done
+
+For each problem, aim to record:
+
+- [ ] Independent attempt and the approach that finally worked
+- [ ] Python implementation
+- [ ] Java implementation
+- [ ] C++ implementation
+- [ ] Time and space complexity
+- [ ] Correctness intuition or invariant
+- [ ] Edge cases and test cases
+- [ ] One lesson learned / mistake to avoid
+- [ ] First revision completed without looking at the solution
+
+## Learning paths
+
+| Stage | Focus | Outcome |
+|---|---|---|
+| 0 | [Foundations](./BASIC_CODING_QUESTIONS.md) | Arrays, strings, loops, functions, sorting, linked lists |
+| 1 | Arrays, hashing, two pointers, sliding window | Recognize common linear-time patterns |
+| 2 | Stack, binary search, linked lists | Handle state, boundaries, and pointer manipulation |
+| 3 | Trees, heaps, backtracking, tries | Build recursive and search intuition |
+| 4 | Graphs and advanced graphs | Master traversal, topological sort, union-find, shortest paths |
+| 5 | Dynamic programming, greedy, intervals | Define states, transitions, and optimal choices |
+| 6 | Math, geometry, bit manipulation | Strengthen low-level and mathematical reasoning |
+| 7 | Mixed interview practice | Solve unfamiliar problems under time constraints |
+
+See the detailed [study plan](./docs/STUDY_PLAN.md) before choosing your pace.
+
+## Progress tracking
+
+Use Git history as your source of truth. Update your own checklist or progress notes only after verifying the relevant solution files. Avoid hard-coded progress percentages: they become misleading when files are added, renamed, or corrected.
+
+Suggested personal metrics:
+
+- Problems attempted
+- Problems solved independently
+- Problems needing hints
+- Problems re-solved successfully
+- Problems implemented in all three languages
+- Patterns that still need revision
+
+## Quality standards
+
+- Prefer clear names and straightforward control flow.
+- Explain *why* the algorithm works, not just what each line does.
+- State complexity for the actual implementation.
+- Include edge cases such as empty input, one element, duplicates, negative values, and overflow where relevant.
+- Keep language implementations idiomatic.
+- Never claim a problem is complete until it has been tested.
+
+Detailed standards: [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## Useful references
+
+- [NeetCode practice](https://neetcode.io/practice)
+- [NeetCode YouTube](https://www.youtube.com/@NeetCode)
+- [LeetCode](https://leetcode.com/problemset/)
+- [Python documentation](https://docs.python.org/3/)
+- [Java documentation](https://docs.oracle.com/en/java/)
+- [C++ reference](https://en.cppreference.com/w/)
 
 ---
 
-<sub>Maintained by [Sairam BN](https://github.com/sairambn) · [Portfolio](https://bnsairam.vercel.app)</sub>
+<div align="center">
+
+**Consistency beats cramming. Understand the pattern. Prove the solution. Revisit it.**
+
+Maintained by [Sairam BN](https://github.com/sairambn) · [Portfolio](https://bnsairam.vercel.app)
+
+</div>
