@@ -48,7 +48,7 @@ A problem is only marked complete when the implementation you claim is present, 
 
 ## Solution coverage
 
-<badge color="success">250 / 250 roadmap folders</badge>
+**Verified coverage: 250 / 250 roadmap folders**
 
 Every numbered day folder from 1 through 250 contains a Python, Java, and C++ implementation. GitHub Actions checks all three files are present and runs Python syntax compilation across the solution tree. This is a source-coverage and syntax check—not a claim that every solution has been runtime-tested against LeetCode.
 
