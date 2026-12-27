@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
     void build(const string& word, const string& begin,
                unordered_map<string, vector<string>>& parents,
