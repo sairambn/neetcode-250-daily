@@ -44,6 +44,12 @@ The repository has 250 numbered entries and 18 category headings, but its curren
 
 The audit script also reports repeated LeetCode slugs. Some overlaps between topic sections may be intentional, but every repeat must be checked against the official category placement. The Math and Geometry section also repeats Happy Number and Plus One internally.
 
+## Implementation coverage
+
+The solution repository now contains exactly 250 numbered day folders (1–250), with one Python, one Java, and one C++ source file in every folder. The strict GitHub Actions coverage check verifies there are no missing or duplicate day numbers and no missing language files.
+
+Python source syntax is also checked with `python -m compileall -q solutions`. This does not replace runtime test cases or compilation of every Java and C++ snippet against the LeetCode judge environment.
+
 ## Why this is not auto-corrected
 
 Changing a problem title, category, or difficulty based on a guess can make a study roadmap less trustworthy. The next correction should compare every entry against the live official list, then update the roadmap and its links together.
