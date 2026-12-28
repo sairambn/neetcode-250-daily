@@ -2,128 +2,192 @@
 
 # NEETCODE 250 — DSA MASTERY
 
-**One repository. Three languages. 250 problems. A repeatable interview-preparation system.**
+**A structured, three-language interview-preparation repository built around 250 NeetCode problems.**
 
-[![Problems](https://img.shields.io/badge/Problem%20Roadmap-250-2563eb?style=for-the-badge)](./PROBLEMS.md)
-[![Languages](https://img.shields.io/badge/Languages-Python%20%7C%20Java%20%7C%20C%2B%2B-0f766e?style=for-the-badge)](#language-coverage)
-[![Implementation coverage](https://img.shields.io/badge/Implementations-250%2F250-16a34a?style=for-the-badge)](#solution-coverage)
-[![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](./LICENSE)
+[![Roadmap](https://img.shields.io/badge/Roadmap-250%20Problems-2563eb?style=for-the-badge)](./PROBLEMS.md)
+[![Solutions](https://img.shields.io/badge/Solution%20Folders-250%2F250-16a34a?style=for-the-badge)](./solutions)
+[![Implementations](https://img.shields.io/badge/Implementations-750-0f766e?style=for-the-badge)](./solutions)
+[![Languages](https://img.shields.io/badge/Python%20%7C%20Java%20%7C%20C%2B%2B-3%20Languages-111827?style=for-the-badge)](#language-coverage)
+[![License](https://img.shields.io/badge/License-MIT-64748b?style=for-the-badge)](./LICENSE)
 
-[Roadmap](./PROBLEMS.md) · [Study Plan](./docs/STUDY_PLAN.md) · [Pattern Playbook](./docs/PATTERN_PLAYBOOK.md) · [Revision System](./docs/REVISION_SYSTEM.md) · [Contributing](./CONTRIBUTING.md)
+[Problem Roadmap](./PROBLEMS.md) · [Study Plan](./docs/STUDY_PLAN.md) · [Pattern Playbook](./docs/PATTERN_PLAYBOOK.md) · [Revision System](./docs/REVISION_SYSTEM.md) · [Contributing](./CONTRIBUTING.md)
 
 </div>
 
 ---
 
-## The mission
+## What this repository is
 
-Build durable problem-solving skill—not just a folder of copied answers. Every problem should help you understand a reusable pattern, explain the trade-offs, implement a reliable solution, and recall it later without looking.
+This repository is a practical DSA learning and interview-preparation workspace. It brings together:
 
-## Repository map
+- The ordered **NeetCode 250** problem roadmap.
+- **250 day-based solution folders**, numbered from 1 to 250.
+- A Python, Java, and C++ implementation in each solution folder (**750 source files**).
+- Beginner coding exercises and a guided learning path.
+- Pattern notes, revision guidance, contribution standards, and automated repository audits.
+
+The goal is not simply to collect answers. It is to build the ability to recognize patterns, explain algorithmic decisions, write correct code, analyze complexity, and solve problems independently.
+
+## Repository at a glance
+
+| Area | What you'll find |
+|---|---|
+| Problem roadmap | 250 numbered problems with difficulty labels and LeetCode links |
+| Solutions | Day-based Python, Java, and C++ implementations |
+| Foundations | Beginner-friendly coding questions and exercises |
+| Learning resources | Study plan, pattern playbook, and revision system |
+| Quality checks | Scripts to audit roadmap structure and solution coverage |
+| Contribution guide | Consistent expectations for explanations and implementations |
+
+## Repository structure
 
 | Path | Purpose |
 |---|---|
-| [`PROBLEMS.md`](./PROBLEMS.md) | Ordered 250-problem roadmap and LeetCode links |
+| [`PROBLEMS.md`](./PROBLEMS.md) | Ordered problem roadmap, categories, difficulty labels, and LeetCode links |
+| [`solutions/`](./solutions) | 250 day folders containing language implementations |
 | [`basics/`](./basics) | Foundational coding exercises |
-| [`solutions/`](./solutions) | Problem implementations |
 | [`BASIC_CODING_QUESTIONS.md`](./BASIC_CODING_QUESTIONS.md) | 30 beginner-level questions |
-| [`docs/STUDY_PLAN.md`](./docs/STUDY_PLAN.md) | Structured learning plan |
-| [`docs/PATTERN_PLAYBOOK.md`](./docs/PATTERN_PLAYBOOK.md) | Pattern recognition and decision guide |
+| [`docs/STUDY_PLAN.md`](./docs/STUDY_PLAN.md) | Recommended learning pace and phased study plan |
+| [`docs/PATTERN_PLAYBOOK.md`](./docs/PATTERN_PLAYBOOK.md) | Pattern recognition and problem-solving guide |
 | [`docs/REVISION_SYSTEM.md`](./docs/REVISION_SYSTEM.md) | Spaced repetition and mistake tracking |
+| [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) | Current differences between this roadmap and official NeetCode totals |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Solution quality and contribution standards |
-| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Standard explanation template |
-| [`scripts/audit_roadmap.py`](./scripts/audit_roadmap.py) | Roadmap integrity audit |
-| [`scripts/check_solution_coverage.py`](./scripts/check_solution_coverage.py) | Python / Java / C++ coverage report |
-| [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) | Known roadmap discrepancies and audit results |
+| [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) | Reusable solution explanation template |
+| [`scripts/audit_roadmap.py`](./scripts/audit_roadmap.py) | Checks roadmap numbering, categories, difficulty, and repeated slugs |
+| [`scripts/check_solution_coverage.py`](./scripts/check_solution_coverage.py) | Checks day folders and language-file coverage |
 
 ## Language coverage
 
-Solutions are organized around three interview languages:
+Every numbered solution folder is intended to contain these three files:
 
-- **Python** — concise implementation and rapid prototyping.
-- **Java** — explicit types, collections, and object-oriented design.
-- **C++** — STL fluency, performance, and memory-aware implementation.
+| Language | File | Focus |
+|---|---|---|
+| Python | `Solution.py` | Readable implementation and rapid problem solving |
+| Java | `Solution.java` | Strong typing, collections, and object-oriented implementation |
+| C++ | `Solution.cpp` | STL fluency and performance-aware implementation |
 
-A problem is only marked complete when the implementation you claim is present, readable, and tested. Do not treat a copied or unverified answer as a solved problem.
+**Coverage target: 250 folders × 3 languages = 750 implementations.**
 
-## Solution coverage
+File presence is not the same as a verified accepted submission. Treat a problem as mastered only after you understand the approach, test edge cases, and can reproduce the solution independently.
 
-**Verified coverage: 250 / 250 roadmap folders**
+## Getting started
 
-Every numbered day folder from 1 through 250 contains a Python, Java, and C++ implementation. GitHub Actions checks all three files are present and runs Python syntax compilation across the solution tree. This is a source-coverage and syntax check—not a claim that every solution has been runtime-tested against LeetCode.
+1. Read the [problem roadmap](./PROBLEMS.md).
+2. Review the [study plan](./docs/STUDY_PLAN.md) and choose a sustainable pace.
+3. Open a day folder under [`solutions/`](./solutions).
+4. Attempt the problem before looking at an implementation.
+5. Compare approaches across Python, Java, and C++.
+6. Record the pattern, correctness reasoning, complexity, and mistakes.
+7. Revisit the problem using the [revision system](./docs/REVISION_SYSTEM.md).
 
-## The daily workflow
+### Run the repository audits
 
-1. **Attempt first.** Spend 25–40 minutes exploring the problem before reading an editorial.
-2. **Identify the pattern.** Write down the clue that suggests the data structure or algorithm.
-3. **Implement.** Solve independently, then write clean code.
-4. **Explain.** Record the invariant, correctness reasoning, complexity, and edge cases.
-5. **Verify.** Test normal, boundary, and adversarial inputs.
-6. **Translate.** Re-implement in the other languages as deliberate practice.
-7. **Review.** Re-solve from memory on the revision dates in the [revision system](./docs/REVISION_SYSTEM.md).
+From the repository root:
+
+```bash
+python scripts/check_solution_coverage.py --strict
+python scripts/audit_roadmap.py
+```
+
+The coverage checker verifies the numbered day folders and the presence of all three language files. The roadmap auditor checks the 250 entries, 18 category sections, declared counts, difficulty distribution, and repeated problem slugs.
+
+## The daily problem-solving workflow
+
+1. **Understand:** Restate the problem, constraints, and expected output.
+2. **Attempt:** Spend focused time finding a solution before consulting hints.
+3. **Baseline:** Consider a brute-force approach and identify its bottleneck.
+4. **Recognize:** Choose a data structure or algorithmic pattern and explain why it fits.
+5. **Implement:** Write clean, idiomatic code.
+6. **Verify:** Test typical, boundary, and adversarial cases.
+7. **Analyze:** State time and space complexity.
+8. **Explain:** Write the invariant or reasoning that makes the solution correct.
+9. **Revise:** Re-solve later without referring to the original code.
+
+## Learning roadmap
+
+The problem set is organized around these 18 areas:
+
+1. Arrays and Hashing
+2. Two Pointers
+3. Sliding Window
+4. Stack
+5. Binary Search
+6. Linked List
+7. Trees
+8. Heap / Priority Queue
+9. Backtracking
+10. Tries
+11. Graphs
+12. Advanced Graphs
+13. 1-D Dynamic Programming
+14. 2-D Dynamic Programming
+15. Greedy
+16. Intervals
+17. Bit Manipulation
+18. Math and Geometry
+
+Use the [study plan](./docs/STUDY_PLAN.md) to progress from fundamentals to mixed interview practice. Use the [pattern playbook](./docs/PATTERN_PLAYBOOK.md) to learn when and why to apply each technique.
+
+## Roadmap accuracy: read this before tracking completion
+
+The repository contains 250 numbered roadmap entries and 18 category headings, but the current problem list has **not yet been fully reconciled with the official NeetCode 250 distribution**.
+
+The audit recorded in [`docs/ROADMAP_AUDIT.md`](./docs/ROADMAP_AUDIT.md) identifies these differences:
+
+| Category | Repository | Official target |
+|---|---:|---:|
+| Stack | 15 | 14 |
+| Bit Manipulation | 9 | 10 |
+| Difficulty — Easy | 53 | 60 |
+| Difficulty — Medium | 156 | 155 |
+| Difficulty — Hard | 41 | 35 |
+
+The audit also reports repeated LeetCode problem slugs that need review. Some cross-category overlap may be intentional. Run the audit script for the full report; do not assume the roadmap is an exact official copy until each discrepancy is checked against the [official NeetCode 250](https://neetcode.io/practice/practice/neetcode250).
 
 ## Definition of done
 
-For each problem, aim to record:
+A problem should move from “attempted” to “mastered” only when you can:
 
-- [ ] Independent attempt and the approach that finally worked
-- [ ] Python implementation
-- [ ] Java implementation
-- [ ] C++ implementation
-- [ ] Time and space complexity
-- [ ] Correctness intuition or invariant
-- [ ] Edge cases and test cases
-- [ ] One lesson learned / mistake to avoid
-- [ ] First revision completed without looking at the solution
+- [ ] Explain the problem and constraints in your own words.
+- [ ] Derive an approach without copying an editorial.
+- [ ] Explain why the algorithm is correct.
+- [ ] Implement the solution cleanly.
+- [ ] Test edge cases and tricky inputs.
+- [ ] State time and space complexity.
+- [ ] Explain the solution in Python, Java, and C++.
+- [ ] Re-solve it later without looking at the original code.
+- [ ] Record the key pattern and one lesson learned.
 
-## Learning paths
+## Study pace
 
-| Stage | Focus | Outcome |
-|---|---|---|
-| 0 | [Foundations](./BASIC_CODING_QUESTIONS.md) | Arrays, strings, loops, functions, sorting, linked lists |
-| 1 | Arrays, hashing, two pointers, sliding window | Recognize common linear-time patterns |
-| 2 | Stack, binary search, linked lists | Handle state, boundaries, and pointer manipulation |
-| 3 | Trees, heaps, backtracking, tries | Build recursive and search intuition |
-| 4 | Graphs and advanced graphs | Master traversal, topological sort, union-find, shortest paths |
-| 5 | Dynamic programming, greedy, intervals | Define states, transitions, and optimal choices |
-| 6 | Math, geometry, bit manipulation | Strengthen low-level and mathematical reasoning |
-| 7 | Mixed interview practice | Solve unfamiliar problems under time constraints |
+The [study plan](./docs/STUDY_PLAN.md) outlines three practical modes:
 
-See the detailed [study plan](./docs/STUDY_PLAN.md) before choosing your pace.
+| Pace | New problems | Suitable for |
+|---|---:|---|
+| Steady | 1 per day, 5 days/week | Balancing preparation with college or work |
+| Intensive | 2 per day, 5 days/week | A dedicated preparation period |
+| Revision-first | 1 new + 1 review per day | Strengthening retention after a first pass |
 
-## Roadmap integrity
-
-The roadmap is under source verification. Run `python scripts/audit_roadmap.py` to check its 250 numbered entries, 18 sections, category counts, and difficulty distribution. The current audit findings are documented in [ROADMAP_AUDIT.md](./docs/ROADMAP_AUDIT.md). Do not treat the manually maintained roadmap as officially reconciled until those warnings are resolved.
-
-## Progress tracking
-
-Use Git history as your source of truth. Update your own checklist or progress notes only after verifying the relevant solution files. Avoid hard-coded progress percentages: they become misleading when files are added, renamed, or corrected.
-
-Suggested personal metrics:
-
-- Problems attempted
-- Problems solved independently
-- Problems needing hints
-- Problems re-solved successfully
-- Problems implemented in all three languages
-- Patterns that still need revision
+Consistency and independent recall matter more than rushing to finish all 250.
 
 ## Quality standards
 
 - Prefer clear names and straightforward control flow.
-- Explain *why* the algorithm works, not just what each line does.
+- Explain why an approach works, not just what the code does.
 - State complexity for the actual implementation.
-- Include edge cases such as empty input, one element, duplicates, negative values, and overflow where relevant.
-- Keep language implementations idiomatic.
-- Never claim a problem is complete until it has been tested.
+- Consider empty inputs, single elements, duplicates, negative values, and overflow where relevant.
+- Keep each language implementation idiomatic.
+- Do not claim runtime validation unless the solution has actually been tested.
+- Keep roadmap changes traceable and verify problem links, categories, and difficulty labels.
 
-Detailed standards: [CONTRIBUTING.md](./CONTRIBUTING.md).
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the full contribution guidelines and [`templates/SOLUTION_TEMPLATE.md`](./templates/SOLUTION_TEMPLATE.md) for the expected explanation format.
 
 ## Useful references
 
-- [NeetCode practice](https://neetcode.io/practice)
+- [Official NeetCode practice](https://neetcode.io/practice)
+- [NeetCode 250](https://neetcode.io/practice/practice/neetcode250)
 - [NeetCode YouTube](https://www.youtube.com/@NeetCode)
-- [LeetCode](https://leetcode.com/problemset/)
+- [LeetCode problem set](https://leetcode.com/problemset/)
 - [Python documentation](https://docs.python.org/3/)
 - [Java documentation](https://docs.oracle.com/en/java/)
 - [C++ reference](https://en.cppreference.com/w/)
@@ -132,7 +196,7 @@ Detailed standards: [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 <div align="center">
 
-**Consistency beats cramming. Understand the pattern. Prove the solution. Revisit it.**
+**Understand the pattern. Write the solution. Prove it. Revisit it.**
 
 Maintained by [Sairam BN](https://github.com/sairambn) · [Portfolio](https://bnsairam.vercel.app)
 
